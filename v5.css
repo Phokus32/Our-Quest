@@ -1,0 +1,30 @@
+:root{--bg:#0b1e21;--panel:#142e31;--panel2:#203e40;--line:#395451;--text:#fff5de;--muted:#b6ccc4;--gold:#ffda90;--purple:#93e1c4;--pink:#ecb28e;--green:#81deba;color-scheme:dark}
+body{background:radial-gradient(ellipse at 72% 0,#244b46,transparent 56rem),var(--bg)!important;color:var(--text);font:15px/1.45 system-ui,sans-serif}
+.app .side,.bottom,.mobileNav,.modal,.oq-login-screen .card{background:#0e2528!important;border-color:var(--line)!important}
+.app main{min-width:0;max-width:1220px;width:100%;margin:auto;padding-top:16px}
+.app h1,.app h2,.brand b,.modal h2{font-family:Georgia,serif;letter-spacing:-.025em;color:#fff2d4}
+.app h1{font-size:clamp(26px,3vw,40px);margin:3px 0}
+.eyebrow,.journey small,.chart,.demo{color:var(--gold)!important;font:700 11px/1.4 system-ui;letter-spacing:.15em}
+.card,.oq4-ach,.stat,.oq368-task-row,.oq3-weight-panel{background:#142e31!important;border:1px solid var(--line)!important;border-radius:14px!important;box-shadow:0 4px 14px #05141724!important}
+.nav button.active,.btn{background:linear-gradient(#ffe1a1,#eab567)!important;color:#272416!important;border-color:#f1cd90!important;text-shadow:none!important;box-shadow:none!important}
+.nav button:hover,.btn2,.tag,.chip,.iconbtn,select,input,textarea,.selectSmall{background:#203d40!important;border-color:#47645e!important;color:#f7f4db!important}
+.bar i{background:linear-gradient(90deg,#49b6a0,#b4e6ad)!important}
+button:focus-visible,summary:focus-visible{outline:3px solid #ffd58c;outline-offset:3px}
+.world{overflow:auto;border:2px solid #bd9958;border-radius:18px;max-height:min(58vw,620px);scrollbar-width:thin;box-shadow:0 10px 30px #06141965}
+.land{position:relative;aspect-ratio:3/2;background:url(assets/realm.webp) center/100% 100% no-repeat}
+.pin{position:absolute;transform:translate(-50%,-50%);color:#fff5d4;background:#0b2326f5;border:1.5px solid #f4d291;border-radius:30px;font:bold clamp(12px,1.25vw,17px) Georgia;box-shadow:0 3px 8px #0008;padding:10px 16px;white-space:nowrap;cursor:pointer}
+.pin:hover,.pin:focus-visible{background:#fce0a1;color:#17302e}
+.chart,.demo{padding:10px 2px;display:flex;align-items:center;justify-content:space-between;gap:5px}
+.chart button,.demo button,.return,.letter button{padding:7px 10px;border-radius:9px;color:#fbd592;background:transparent;border:1px solid #657969;cursor:pointer}
+.return,.letter footer button{padding:4px 0;border:0}
+main:is([data-route=tasks],[data-route=rewards],[data-route=quests]) :is(.card,.section,.task,.listline){padding:var(--oq4-row) 12px!important;margin-block:5px!important}
+main:is([data-route=tasks],[data-route=rewards],[data-route=quests]) :is(h2,h3,p){margin-block:6px}
+main:is([data-route=tasks],[data-route=rewards],[data-route=quests]) .grid{gap:9px}
+.journey progress{width:100%;accent-color:#f1c579;height:17px}.journey button{display:block;margin-top:14px}
+.records{margin:16px 0}.records summary{cursor:pointer;padding:15px;background:#1e3a3b;border-radius:12px;color:var(--gold)}
+.post{max-width:820px;margin:auto}.post input,.post textarea{width:100%}
+#letters{height:44dvh;overflow:auto;padding:10px 3px;overscroll-behavior:contain}
+.letter{width:fit-content;max-width:85%;background:#274448;padding:10px 15px;border-radius:16px 16px 16px 3px;margin:8px 0;overflow-wrap:anywhere;white-space:pre-wrap}
+.mine{margin-left:auto;background:#215b51;border-radius:16px 16px 3px 16px}
+.letter footer{font-size:11px;color:#c7dcd5}.post blockquote{margin:3px 0 7px;padding:5px 10px;border-left:2px solid var(--gold);color:#eadbb5;overflow-wrap:anywhere}
+@media(max-width:720px){.app main{padding:10px 10px 110px}.pin{padding:9px 7px;font-size:12px}.world{max-height:64vw}.chart{letter-spacing:.08em}.demo{font-size:10px}.demo button{letter-spacing:0}.app .top{flex-wrap:wrap;gap:6px}.card{min-width:0}.post{padding:10px!important}.app .grid.two{grid-template-columns:minmax(0,1fr)}}

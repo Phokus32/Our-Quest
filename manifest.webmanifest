@@ -1,1 +1,24 @@
-{"name":"Our Quest","short_name":"Our Quest","start_url":"./","display":"standalone","background_color":"#160e2b","theme_color":"#160e2b","icons":[{"src":"assets/our-quest-icon.png","sizes":"any","type":"image/png","purpose":"any maskable"}]}
+{
+  "name": "Our Quest",
+  "short_name": "Our Quest",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#160e2b",
+  "theme_color": "#160e2b",
+  "icons": [
+    {
+      "src": "assets/oq4-app-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/oq4-app-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "id": "./",
+  "scope": "./"
+}
