@@ -68,7 +68,11 @@ window.render=function(){
  if(heading&&page!=='home')heading.insertAdjacentHTML('beforebegin','<button class="return" onclick="nav(\'home\')">← World map</button>');
  if(page==='home')zoomVale(0);
  if(page==='messages')bindMail();
- document.querySelectorAll('.sidefoot').forEach(e=>e.textContent=window.VALE_DEMO?'V5 · Playtest · Saved on this device':'Our Quest · V5');
+ document.querySelectorAll('.sidefoot').forEach(e=>{
+   if(window.VALE_DEMO)e.textContent='V5 · Playtest · Saved on this device';
+   else if(e.querySelector('b'))e.querySelector('b').textContent='Our Quest · V5';
+ });
+ if(window.oqCloudActive && page==='settings')main.insertAdjacentHTML('beforeend','<button class="btn2" onclick="oqSignOut()">Sign out</button>');
  if(window.VALE_DEMO)main.insertAdjacentHTML('afterbegin','<div class="demo">PLAYTEST · Sample data only <button onclick="switchPlayer(other().id)">Switch to '+safe(other().name)+'</button></div>');
  return result;
 };
